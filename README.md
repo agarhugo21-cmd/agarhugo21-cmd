@@ -1,10 +1,10 @@
 ## Hola, soy Hugo 👋
 
-Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red) en Digitech FP Madrid.
+Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red) en Digitech FP Madrid.  
 Me interesan las **redes**, los **sistemas** y las **bases de datos**: montar algo, romperlo en el laboratorio y volver a dejarlo funcionando.
 
-🌐 **Portfolio:** [hugogonzalezgarcia.es](https://hugogonzalezgarcia.es)
-💼 **LinkedIn:** [Hugo González García](https://www.linkedin.com/in/hugo-gonz%C3%A1lez-garc%C3%ADa-54010b175/)
+🌐 **Portfolio:** [hugogonzalezgarcia.es](https://hugogonzalezgarcia.es)  
+💼 **LinkedIn:** [Hugo González García](https://www.linkedin.com/in/hugo-gonz%C3%A1lez-garc%C3%ADa-54010b175/)  
 📫 **Email:** agarhugo21@gmail.com
 
 ### 🔧 Con qué trabajo
