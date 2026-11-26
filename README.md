@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hola, soy Hugo 👋
 
-<!--
-**agarhugo21-cmd/agarhugo21-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red) en Digitech FP Madrid.
+Me interesan las **redes**, los **sistemas** y las **bases de datos**: montar algo, romperlo en el laboratorio y volver a dejarlo funcionando.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [hugogonzalezgarcia.es](https://hugogonzalezgarcia.es)
+💼 **LinkedIn:** [Hugo González García](https://www.linkedin.com/in/hugo-gonz%C3%A1lez-garc%C3%ADa-54010b175/)
+📫 **Email:** agarhugo21@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Con qué trabajo
+
+- **Redes:** Cisco IOS, Packet Tracer, VLANs e inter-VLAN, RIP, OSPF, EIGRP, subnetting, DHCP
+- **Sistemas:** Windows Server y Active Directory, Linux (usuarios, permisos y servicios), VirtualBox y VMware
+- **Bases de datos:** MySQL y Oracle, SQL, triggers
+- **Desarrollo:** HTML, CSS, JavaScript, Python, Arduino
+
+### 🚀 Proyectos
+
+- 🤖 **Robotics Masters**: robot finalista del ASTI Robotics Challenge 2026 (Arduino + Python, control por WiFi/UDP)
+- 🍽️ **La Casa Antigua 1899**: web completa de un restaurante ficticio, sin frameworks → [verla](https://hugogonzalezgarcia.es/proyectos/restaurante/)
+- 🗄️ **[Triggers en MySQL](https://github.com/agarhugo21-cmd/mysql-triggers-tienda)**: 10 triggers que mantienen solos la coherencia de los pedidos de una tienda
+
+### 🎓 Formación
+
+- Grado Superior en ASIR · Digitech FP Madrid (2025 – 2027)
+- Introducción a la Ciberseguridad y Fundamentos de Ciberseguridad · Cisco Networking Academy
+
+📍 Madrid · Buscando **prácticas en sistemas y redes**
