@@ -23,6 +23,7 @@ Me interesan las **redes**, los **sistemas** y las **bases de datos**: montar al
 ### 🎓 Formación
 
 - Grado Superior en ASIR · Digitech FP Madrid (2025 – 2027)
-- Introducción a la Ciberseguridad y Fundamentos de Ciberseguridad · Cisco Networking Academy
+- Introducción a la Ciberseguridad · Cisco Networking Academy ([ver insignia](https://www.credly.com/badges/9e4b54c9-1e8d-414b-a5e9-50c37e8c5df9))
+- Fundamentos de Ciberseguridad · Cisco Networking Academy (en curso)
 
 📍 Madrid · Buscando **prácticas en sistemas y redes**
