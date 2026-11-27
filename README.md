@@ -1,6 +1,6 @@
 ## Hola, soy Hugo 👋
 
-Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red) en Digitech FP Madrid.  
+Estudiante de **2.º de ASIR** (Administración de Sistemas Informáticos en Red) en [Digitech FP Madrid](https://www.digitechfp.com).  
 Me interesan las **redes**, los **sistemas** y la **ciberseguridad**: montar algo, romperlo en el laboratorio y volver a dejarlo funcionando.
 
 📍 Madrid · Buscando **prácticas en sistemas, redes o soporte IT**
@@ -43,6 +43,6 @@ Ayudo de forma voluntaria a personas mayores, familias y pequeños negocios con 
 
 ### 🎓 Formación
 
-- Grado Superior en ASIR · Digitech FP Madrid (2025 – 2027)
+- Grado Superior en ASIR · [Digitech FP Madrid](https://www.digitechfp.com) (2025 – 2027)
 - Introducción a la Ciberseguridad · Cisco Networking Academy ([ver insignia](https://www.credly.com/badges/9e4b54c9-1e8d-414b-a5e9-50c37e8c5df9))
 - Fundamentos de Ciberseguridad · Cisco Networking Academy (en curso)
